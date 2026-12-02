@@ -4,6 +4,8 @@ A simple study tracking application built with **React**, **Vite**, and **Tailwi
 
 🌐 **Live Demo:** https://study-tracker-three-azure.vercel.app/today
 
+> ⚠️ **Currently down** — this link returns 404 as of 2026-12-02. The app needs to be redeployed before the link works again.
+
 ## ✨ Features
 
 - 📚 Track subjects and chapters
