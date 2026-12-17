@@ -1,6 +1,6 @@
 # Study Tracker
 
-#### Video Demo: PASTE_YOUR_YOUTUBE_VIDEO_URL_HERE
+#### Video Demo: https://www.youtube.com/watch?v=-Ma3QRjVvwM
 
 #### Author: Tasneem Sahat
 
