@@ -2,7 +2,7 @@
 
 #### Video Demo: https://www.youtube.com/watch?v=-Ma3QRjVvwM
 
-#### Author: Tasneem Sahat
+#### Author: Tasnim Al Sahat
 
 ## Description
 
